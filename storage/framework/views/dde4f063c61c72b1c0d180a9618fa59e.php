@@ -1,0 +1,1 @@
+<?php /**PATH C:\xampp\htdocs\perpus_ujikom\resources\views/admin/data_admin.blade.php ENDPATH**/ ?>
